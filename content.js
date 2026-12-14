@@ -6,19 +6,19 @@
 
 window.PORTFOLIO = {
   name: "Mo Maaz",
-  title: "Budgeting & Business Performance Analyst",
+  title: "Financial Analyst",
   location: "Riyadh, Saudi Arabia",
   email: "maaz.eesa@yahoo.com",
   linkedin: "https://www.linkedin.com/in/momaaz/",
   profileImage: "assets/mo-maaz-profile.jpg",
   cvFile: "assets/Mo-Maaz-CV.pdf",
 
-  headlineLine1: "Budgets and performance,",
-  headlineLine2: "made clearer for better decisions.",
+  headlineLine1: "Connecting finance,",
+  headlineLine2: "operations and data.",
 
-  introduction: "I analyse budgets, costs, operational performance and management information to make variances clearer, improve planning and support better business decisions.",
+  introduction: "I connect financial planning, mining operations and cost analysis to support clearer management decisions. Explore independently developed demonstrations built with synthetic data.",
 
-  availability: "Open to business performance, budgeting and analytics roles",
+  availability: "Open to finance, FP&A and mining cost analysis roles",
 
   stakeholders: [
     "CFO Office",
@@ -70,6 +70,7 @@ window.PORTFOLIO = {
   ],
 
   projects: [
+    { number: "01", category: "FINANCIAL MODELLING · GOLD MINING", title: "Gold Mining Financial Model & Feasibility Analysis", summary: "Interactive synthetic project economics model. Adjust grade, recovery, price, cost and capital assumptions to see cash flow, NPV, IRR and sensitivity change.", challenge: "A mine investment decision needs production and cost assumptions connected to unlevered cash flow, rather than a static headline NPV.", solution: "Built a transparent eight-year illustrative model with scenario controls, annual cash flows, break-even price and exportable synthetic results.", impact: ["Live assumption controls", "Cash flow and sensitivity analysis", "Explicit methodology and reconciliation"], tools: ["Financial Modeling", "Mining Economics", "JavaScript", "Excel methodology"], visual: "finance", url: "projects/gold-mining-model/" },
     {
       number: "01",
       category: "BUSINESS PERFORMANCE · EXECUTIVE REPORTING",
