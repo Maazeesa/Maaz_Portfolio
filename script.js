@@ -19,10 +19,10 @@
     items.map(render).join("");
 
   const arrow =
-    '<span class="arrow" aria-hidden="true">→</span>';
+    '<span class="arrow" aria-hidden="true"></span>';
 
   const check =
-    '<span class="check" aria-hidden="true">✓</span>';
+    '<span class="check" aria-hidden="true">�</span>';
 
 
   function dashboard(type) {
@@ -409,7 +409,7 @@
             </h2>
 
             <span class="location">
-              ⌖ ${$(p.location)}
+              ? ${$(p.location)}
             </span>
 
             <div class="availability">
@@ -431,7 +431,7 @@
 
           <p class="overline">
             ${$(p.name).toUpperCase()}
-            · PROFESSIONAL PORTFOLIO
+            � PROFESSIONAL PORTFOLIO
           </p>
 
           <div class="title-badge">
@@ -497,7 +497,7 @@
               href="${$(p.cvFile)}"
               download
             >
-              ↓ Download CV
+               Download CV
             </a>
 
             <a
@@ -505,6 +505,14 @@
               href="#experience"
             >
               Professional experience ${arrow}
+            </a>
+
+            <a
+              class="text-action"
+              href="assets/Maaz_Finance_Mining_Synthetic_Models.xlsx"
+              download
+            >
+              Download synthetic Excel models ${arrow}
             </a>
 
           </div>
@@ -552,7 +560,7 @@
         <div class="section-title">
 
           <p>
-            01 · ABOUT
+            01 � ABOUT
           </p>
 
           <h2>
@@ -609,7 +617,7 @@
         <div class="section-title centered">
 
           <p>
-            02 · PROFESSIONAL RECOMMENDATIONS
+            02 � PROFESSIONAL RECOMMENDATIONS
           </p>
 
           <h2>
@@ -633,7 +641,7 @@
               <article class="recommendation-card">
 
                 <div class="quote-mark">
-                  “
+                  "
                 </div>
 
                 <blockquote>
@@ -664,7 +672,7 @@
                   target="_blank"
                   rel="noreferrer"
                 >
-                  ▣ View privacy-safe letter ${arrow}
+                  ? View privacy-safe letter ${arrow}
                 </a>
 
               </article>
@@ -686,7 +694,7 @@
         <div class="section-title centered">
 
           <p>
-            03 · SELECTED PROJECTS
+            03 � SELECTED PROJECTS
           </p>
 
           <h2>
@@ -818,7 +826,7 @@
         <div class="section-title centered light">
 
           <p>
-            04 · WORKING METHOD
+            04 � WORKING METHOD
           </p>
 
           <h2>
@@ -913,7 +921,7 @@
         <div class="section-title">
 
           <p>
-            05 · CAPABILITIES
+            05 � CAPABILITIES
           </p>
 
           <h2>
@@ -1010,7 +1018,7 @@
         <div class="section-title centered">
 
           <p>
-            06 · EXPERIENCE
+            06 � EXPERIENCE
           </p>
 
           <h2>
@@ -1099,7 +1107,7 @@
         <div>
 
           <p class="overline">
-            07 · CONTACT
+            07 � CONTACT
           </p>
 
           <h2>
@@ -1170,7 +1178,7 @@
           <div>
 
             <span class="contact-icon">
-              ⌖
+              ?
             </span>
 
             <span>
@@ -1212,10 +1220,12 @@
       </p>
 
       <span>
-        © 2026 ${$(p.name)}
+        c 2026 ${$(p.name)}
       </span>
 
     </footer>
   `;
 
 })();
+
+
