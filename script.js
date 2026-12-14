@@ -807,8 +807,14 @@
 
                 <div class="visual-shell">
 
-                    ${
-    project.image
+                    ${project.url ? `
+                      <div class="project-visual" aria-label="${$(project.title)} project summary">
+                        <span>PROJECT ${$(project.number)}</span>
+                        <strong>${$(project.title)}</strong>
+                        <p>${$(project.impact[0])} / ${$(project.impact[1])}</p>
+                        <small>SYNTHETIC, INTERACTIVE DEMONSTRATION</small>
+                      </div>
+                    ` : project.image
       ? `
         <img
           class="project-dashboard-image"
