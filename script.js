@@ -19,10 +19,10 @@
     items.map(render).join("");
 
   const arrow =
-    '<span class="arrow" aria-hidden="true"></span>';
+    '<span class="arrow" aria-hidden="true">&gt;</span>';
 
   const check =
-    '<span class="check" aria-hidden="true">�</span>';
+    '<span class="check" aria-hidden="true">+</span>';
 
 
   function dashboard(type) {
@@ -409,7 +409,7 @@
             </h2>
 
             <span class="location">
-              ? ${$(p.location)}
+              ${$(p.location)}
             </span>
 
             <div class="availability">
@@ -497,7 +497,7 @@
               href="${$(p.cvFile)}"
               download
             >
-               Download CV
+              Download CV
             </a>
 
             <a
@@ -681,7 +681,7 @@
                   target="_blank"
                   rel="noreferrer"
                 >
-                  ? View privacy-safe letter ${arrow}
+                  View privacy-safe letter ${arrow}
                 </a>
 
               </article>
@@ -1242,5 +1242,6 @@
   `;
 
 })();
+
 
 
