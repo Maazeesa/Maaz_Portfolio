@@ -80,6 +80,15 @@ window.PORTFOLIO = {
 
   ],
 
+  capabilities: [
+    { name: "Financial Planning & Analysis", skills: "Budgeting, Forecasting, Variance Analysis, Financial Modeling" },
+    { name: "Cost & Management Accounting", skills: "Cost Analysis, Unit Economics, Cost Control, Management Reporting" },
+    { name: "Mining & Operational Finance", skills: "Feasibility Support, Mine Planning, Production Drivers, Mining Economics" },
+    { name: "Financial Performance", skills: "Scenario Analysis, NPV, IRR, Sensitivity Analysis" },
+    { name: "Business Intelligence", skills: "Power BI, Advanced Excel, Power Query, DAX" },
+    { name: "Reporting Automation", skills: "Power Automate, Microsoft Forms, Data Validation, Review Controls" }
+  ],
+
   languages: [
     { name: "English", level: "Professional working" },
     { name: "Hindi", level: "Native" },
