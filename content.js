@@ -76,7 +76,7 @@ window.PORTFOLIO = {
     { number: "04", category: "EXECUTIVE � PERFORMANCE", title: "Executive Mining Performance Dashboard", summary: "A decision focused view of gold output and cost variance with a tonnes, grade and recovery bridge.", challenge: "Management needs a reliable link between operational inputs and financial decisions using validated data.", solution: "Operational drivers explain financial impact instead of presenting isolated KPIs.", impact: ["Plan versus actual","Revenue implication","Reconciled production bridge"], tools: ["Management Reporting","KPI Analysis"], visual: "finance", url: "projects/executive-dashboard/" },
     { number: "05", category: "MINING � PRODUCTION PLANNING", title: "Mine Production Planning & Scheduling", summary: "Ore movement, waste, plant capacity and stockpile balances in an adjustable planning case.", challenge: "Management needs a reliable link between operational inputs and financial decisions using validated data.", solution: "Production and plant feed reconcile with opening and closing stockpiles.", impact: ["Capacity constraint","Stockpile balance","Cost per month"], tools: ["Mine Planning","Financial Integration"], visual: "finance", url: "projects/mine-scheduling/" },
     { number: "06", category: "WORKFORCE � FINANCE", title: "Workforce Cost & HR Analytics", summary: "Manpower, paid person days, payroll and catering costs compared with budget.", challenge: "Management needs a reliable link between operational inputs and financial decisions using validated data.", solution: "Aggregate fictional data exposes cost per employee and paid day.", impact: ["Budget variance","Payroll and catering","Defined person-day basis"], tools: ["Workforce Planning","Cost Analysis"], visual: "finance", url: "projects/workforce-cost/" },
-    { number: "07", category: "REPORTING � AUTOMATION", title: "AI-Powered Finance & Reporting Automation", summary: "A controlled sample workflow for validation, financial calculation, management review and release.", challenge: "Management needs a reliable link between operational inputs and financial decisions using validated data.", solution: "Missing and duplicate rows hold the release gate until corrected and reviewed.", impact: ["Data quality checks","Variance calculation","Human approval gate"], tools: ["Reporting Automation","Data Controls"], visual: "finance", url: "projects/finance-automation/" },
+    { number: "07", category: "REPORTING � AUTOMATION", title: "Controlled Finance & Reporting Automation", summary: "A controlled sample workflow for validation, financial calculation, management review and release.", challenge: "Management needs a reliable link between operational inputs and financial decisions using validated data.", solution: "Missing and duplicate rows hold the release gate until corrected and reviewed.", impact: ["Data quality checks","Variance calculation","Human approval gate"], tools: ["Reporting Automation","Data Controls"], visual: "finance", url: "projects/finance-automation/" },
 
   ],
 
@@ -168,6 +168,7 @@ window.PORTFOLIO = {
 
   contactText: "I'm interested in budgeting, business performance, financial analysis, management reporting and finance-related analytical opportunities."
 };
+
 
 
 
