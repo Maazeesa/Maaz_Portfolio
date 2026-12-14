@@ -1,8 +1,8 @@
 :root{
-  --gold:#b88a18;
-  --gold2:#d3aa3e;
-  --brown:#321507;
-  --ink:#181512;
+  --gold:#b58d46;
+  --gold2:#d0ac68;
+  --brown:#102641;
+  --ink:#0b192c;
   --text:#55514d;
   --pale:#f7f6f3;
   --line:#e4e0da;
@@ -23,7 +23,7 @@ body{
   margin:0;
   background:#fff;
   color:var(--ink);
-  font-family:Arial,Helvetica,sans-serif;
+  font-family:Inter,Manrope,system-ui,sans-serif;
   font-size:16px
 }
 
@@ -1505,3 +1505,9 @@ footer>span{
   }
 
 }
+
+
+/* Finance-first identity */
+.hero, .hero-section{background:linear-gradient(135deg,#0b192c,#183456);color:#fff}
+.project-card:hover{transform:translateY(-3px);transition:transform .2s ease}
+
