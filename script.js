@@ -515,6 +515,15 @@
               Download synthetic Excel models ${arrow}
             </a>
 
+            <a
+              class="text-action"
+              href="assets/Maaz_Finance_Mining_Project_Case_Studies.pdf"
+              target="_blank"
+              rel="noopener"
+            >
+              Read project case studies ${arrow}
+            </a>
+
           </div>
 
 
