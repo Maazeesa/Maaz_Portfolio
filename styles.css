@@ -1510,4 +1510,11 @@ footer>span{
 /* Finance-first identity */
 .hero, .hero-section{background:linear-gradient(135deg,#0b192c,#183456);color:#fff}
 .project-card:hover{transform:translateY(-3px);transition:transform .2s ease}
+.hero-main{color:#f8fafc}
+.hero-main .hero-text,.hero-main .stakeholder-line,.hero-main .role-targets span,.hero-main .hero-metrics span{color:#dbe4ef}
+.hero-main .text-action{color:#f8fafc}
+.hero-main .secondary{color:#0b192c}
+.hero-main .primary{color:#0b192c}
+.hero-main .role-targets,.hero-main .hero-metrics{border-color:#58708a}
+.hero-main .stakeholder-line b,.hero-main .hero-metrics div{border-color:#58708a}
 
