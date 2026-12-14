@@ -774,6 +774,8 @@
                   </ul>
 
 
+                  ${project.url ? `<p><a class="project-link" href="${$(project.url)}">Open interactive model</a></p>` : ""}
+
                   <div class="tool-list">
 
                     ${list(
