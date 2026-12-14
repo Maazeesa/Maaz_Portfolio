@@ -1517,4 +1517,9 @@ footer>span{
 .hero-main .primary{color:#0b192c}
 .hero-main .role-targets,.hero-main .hero-metrics{border-color:#58708a}
 .hero-main .stakeholder-line b,.hero-main .hero-metrics div{border-color:#58708a}
+.project-visual{min-height:320px;display:flex;flex-direction:column;justify-content:center;padding:2.2rem;background:linear-gradient(145deg,#0b192c,#1b3858);color:#fff;border-top:5px solid var(--gold)}
+.project-visual span,.project-visual small{color:#d2ad69;font-size:.7rem;font-weight:800;letter-spacing:.13em}
+.project-visual strong{font-size:clamp(1.5rem,2.5vw,2.3rem);line-height:1.15;margin:1.5rem 0}
+.project-visual p{color:#dce5ee;font-size:.95rem}
+.project-visual small{margin-top:1.5rem}
 
