@@ -1524,3 +1524,63 @@ footer>span{
 .project-visual p{color:#dce5ee;font-size:.95rem}
 .project-visual small{margin-top:1.5rem}
 
+
+/* Portrait and introduction share the same navy background. */
+.hero{
+  align-content:center;
+  row-gap:2rem
+}
+.hero .profile-card{
+  width:100%;
+  padding:0;
+  margin:0;
+  border:0;
+  background:none;
+  box-shadow:none;
+  color:#fff;
+  text-align:center
+}
+.photo-frame{
+  width:100%;
+  border-radius:50%;
+  background:#243852;
+  box-shadow:0 0 0 1px #d0ac6880
+}
+.photo-frame img{display:block}
+.profile-copy{padding:1.25rem 0 0}
+.profile-copy>p{font-size:1.25rem;letter-spacing:.08em;color:#fff}
+.profile-copy h2{font-size:1rem;margin:.1rem 0 .5rem;color:var(--gold2)}
+.profile-copy .location{justify-content:center;color:#dbe4ef;font-size:.85rem}
+.profile-copy .availability{
+  border-color:#ffffff30;
+  color:#dcf5e6;
+  text-align:left;
+  line-height:1.55;
+  padding:1rem .5rem 0;
+  gap:.8rem;
+  font-size:.7rem
+}
+.availability i{background:#79dca6;box-shadow:0 0 0 4px #79dca61a}
+.hero-main .overline,.hero-main .title-badge{display:none}
+.hero-main{align-self:center}
+.hero h1 em{color:var(--gold2)}
+@media(max-width:1000px){
+  .hero{align-content:start;padding-top:2rem}
+  .hero .profile-card{
+    display:grid;
+    grid-template-columns:clamp(96px,28vw,158px) minmax(0,1fr);
+    align-items:center;
+    gap:clamp(1rem,4vw,2rem);
+    text-align:left
+  }
+  .profile-copy{padding:0}
+  .profile-copy .location{justify-content:start}
+  .profile-copy .availability{margin-top:.65rem;padding:.65rem 0 0 .3rem;font-size:.64rem}
+}
+@media(max-width:480px){
+  .hero{row-gap:1.6rem}
+  .hero h1{font-size:clamp(1.75rem,8.4vw,2.45rem)}
+  .profile-copy>p{font-size:1.05rem}
+  .profile-copy h2{font-size:.9rem}
+  .profile-copy .location{font-size:.78rem}
+}
