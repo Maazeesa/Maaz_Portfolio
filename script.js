@@ -9,7 +9,7 @@
         ({
           "&": "&amp;",
           "<": "&lt;",
-          ">": "&gt;",
+          ">": "→",
           '"': "&quot;",
           "'": "&#039;"
         })[character]
@@ -332,8 +332,7 @@
   }
 
 
-  document.title =
-    `${p.name} | ${p.title}`;
+
 
 
   document.getElementById("portfolio").innerHTML = `
@@ -412,15 +411,7 @@
               ${$(p.location)}
             </span>
 
-            <div class="availability">
-
-              <i></i>
-
-              <b>
-                ${$(p.availability).toUpperCase()}
-              </b>
-
-            </div>
+            <a class="profile-link" href="${$(p.linkedin)}" target="_blank" rel="noopener">View LinkedIn profile ↗</a>
 
           </div>
 
@@ -431,12 +422,10 @@
 
           <p class="overline">
             ${$(p.name).toUpperCase()}
-            � PROFESSIONAL PORTFOLIO
+            · PROFESSIONAL PORTFOLIO
           </p>
 
-          <div class="title-badge">
-            ${$(p.title).toUpperCase()}
-          </div>
+          
 
           <h1>
 
@@ -453,34 +442,6 @@
           <p class="hero-text">
             ${$(p.introduction)}
           </p>
-
-
-          <div class="stakeholder-line">
-
-            <span>
-              EXECUTIVE REPORTING FOR
-            </span>
-
-            ${list(
-              p.stakeholders,
-              x => `<b>${$(x)}</b>`
-            )}
-
-          </div>
-
-
-          <div class="role-targets">
-
-            <strong>
-              CAREER FOCUS
-            </strong>
-
-            ${list(
-              p.careerFocus,
-              x => `<span>${$(x)}</span>`
-            )}
-
-          </div>
 
 
           <div class="hero-buttons">
@@ -507,22 +468,7 @@
               Professional experience ${arrow}
             </a>
 
-            <a
-              class="text-action"
-              href="assets/Maaz_Finance_Mining_Synthetic_Models.xlsx"
-              download
-            >
-              Download synthetic Excel models ${arrow}
-            </a>
 
-            <a
-              class="text-action"
-              href="assets/Maaz_Finance_Mining_Project_Case_Studies.pdf"
-              target="_blank"
-              rel="noopener"
-            >
-              Read project case studies ${arrow}
-            </a>
 
           </div>
 
@@ -569,11 +515,11 @@
         <div class="section-title">
 
           <p>
-            01 � ABOUT
+            01 · ABOUT
           </p>
 
           <h2>
-            Budgeting and performance analysis built for better business decisions.
+            Why can a lower bill mean a higher cost per metre?
           </h2>
 
         </div>
@@ -626,11 +572,11 @@
         <div class="section-title centered">
 
           <p>
-            02 � PROFESSIONAL RECOMMENDATIONS
+            02 · PROFESSIONAL RECOMMENDATIONS
           </p>
 
           <h2>
-            Trusted by senior business, finance and operational leadership.
+            Recommendations from finance and mining leaders
           </h2>
 
           <span>
@@ -703,29 +649,34 @@
         <div class="section-title centered">
 
           <p>
-            03 � SELECTED PROJECTS
+            03 · SELECTED PROJECTS
           </p>
 
           <h2>
-            Reporting and analysis built around business performance.
+            Seven interactive finance models
           </h2>
 
           <span>
-            Selected examples from business intelligence,
-            operations, mining, planning and workforce analytics.
-            Confidential data and employee information are excluded.
+            Each model uses fictional data. The worked examples below illustrate the calculations independently of the model defaults.
           </span>
 
         </div>
 
 
+        <div class="resources">
+          <a href="assets/Maaz_Finance_Mining_Synthetic_Models.xlsx" download>Excel models ↓</a>
+          <a href="assets/Maaz_Finance_Mining_Project_Case_Studies.pdf" target="_blank" rel="noopener">Case studies PDF ↗</a>
+        </div>
+        <nav class="model-index" aria-label="Jump to a model">
+          ${list(p.projects, project => `<a href="#model-${project.number}">${project.number} · ${$(project.title)}</a>`)}
+        </nav>
         <div class="project-stack">
 
           ${list(
             p.projects,
             project => `
 
-              <article class="case-study">
+              <article class="case-study" id="model-${project.number}">
 
                 <div class="case-number">
                   ${$(project.number)}
@@ -808,11 +759,11 @@
                 <div class="visual-shell">
 
                     ${project.url ? `
-                      <div class="project-visual" aria-label="${$(project.title)} project summary">
-                        <span>PROJECT ${$(project.number)}</span>
-                        <strong>${$(project.title)}</strong>
-                        <p>${$(project.impact[0])} / ${$(project.impact[1])}</p>
-                        <small>SYNTHETIC, INTERACTIVE DEMONSTRATION</small>
+                      <div class="project-visual">
+                        <span>WORKED EXAMPLE · ${$(project.number)}</span>
+                        <strong>${$(project.example[0])}</strong>
+                        <p>${$(project.example[1])}</p>
+                        <small>${$(project.example[2])}</small>
                       </div>
                     ` : project.image
       ? `
@@ -841,11 +792,11 @@
         <div class="section-title centered light">
 
           <p>
-            04 � WORKING METHOD
+            04 · WORKING METHOD
           </p>
 
           <h2>
-            From disconnected data to decision support.
+            How I prepare a management report
           </h2>
 
         </div>
@@ -936,11 +887,11 @@
         <div class="section-title">
 
           <p>
-            05 � CAPABILITIES
+            05 · CAPABILITIES
           </p>
 
           <h2>
-            Analytical capability supported by business and operational understanding.
+            Finance and business intelligence skills
           </h2>
 
         </div>
@@ -1017,6 +968,9 @@
                 ${$(p.education)}
               </b>
             </p>
+            <h3>Certifications</h3>
+            <p>Power BI Data Analytics · Codebasics · Jan 2025</p>
+            <p>Project Management Foundation · LinkedIn · Apr 2025</p>
 
           </div>
 
@@ -1033,11 +987,11 @@
         <div class="section-title centered">
 
           <p>
-            06 � EXPERIENCE
+            06 · EXPERIENCE
           </p>
 
           <h2>
-            Experience across business analysis, reporting, operations and budgeting.
+            From inventory reporting to mining finance
           </h2>
 
         </div>
@@ -1122,11 +1076,11 @@
         <div>
 
           <p class="overline">
-            07 � CONTACT
+            07 · CONTACT
           </p>
 
           <h2>
-            Have a finance, budgeting or performance challenge where data needs to become clearer?
+            Get in touch with Mo Maaz
           </h2>
 
           <p>
@@ -1193,7 +1147,7 @@
           <div>
 
             <span class="contact-icon">
-              ?
+              ⌖
             </span>
 
             <span>
@@ -1235,7 +1189,7 @@
       </p>
 
       <span>
-        c 2026 ${$(p.name)}
+        © 2026 ${$(p.name)}
       </span>
 
     </footer>
