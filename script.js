@@ -9,7 +9,7 @@
         ({
           "&": "&amp;",
           "<": "&lt;",
-          ">": "&gt;",
+          ">": "→",
           '"': "&quot;",
           "'": "&#039;"
         })[character]
@@ -360,7 +360,7 @@
         </a>
 
         <a href="#projects">
-          Projects
+          Case studies
         </a>
 
         <a href="#experience">
@@ -431,7 +431,7 @@
 
           <p class="overline">
             ${$(p.name).toUpperCase()}
-            � PROFESSIONAL PORTFOLIO
+            · PROFESSIONAL PORTFOLIO
           </p>
 
           <div class="title-badge">
@@ -455,76 +455,24 @@
           </p>
 
 
-          <div class="stakeholder-line">
-
-            <span>
-              EXECUTIVE REPORTING FOR
-            </span>
-
-            ${list(
-              p.stakeholders,
-              x => `<b>${$(x)}</b>`
-            )}
-
-          </div>
-
-
-          <div class="role-targets">
-
-            <strong>
-              CAREER FOCUS
-            </strong>
-
-            ${list(
-              p.careerFocus,
-              x => `<span>${$(x)}</span>`
-            )}
-
-          </div>
-
-
           <div class="hero-buttons">
 
             <a
               class="primary"
               href="#projects"
             >
-              Explore projects ${arrow}
+              Explore case studies ${arrow}
             </a>
 
             <a
               class="secondary"
-              href="${$(p.cvFile)}"
+              href="${$(p.cvFile)}?v=fp21"
               download
             >
-              Download CV
+              Financial Analyst CV ↓
             </a>
 
-            <a
-              class="text-action"
-              href="#experience"
-            >
-              Professional experience ${arrow}
-            </a>
-
-            <a
-              class="text-action"
-              href="assets/Maaz_Finance_Mining_Synthetic_Models.xlsx"
-              download
-            >
-              Download synthetic Excel models ${arrow}
-            </a>
-
-            <a
-              class="text-action"
-              href="assets/Maaz_Finance_Mining_Project_Case_Studies.pdf"
-              target="_blank"
-              rel="noopener"
-            >
-              Read project case studies ${arrow}
-            </a>
-
-          </div>
+            <a class="text-action" href="#experience">Experience ${arrow}</a></div>
 
 
           <div class="hero-metrics">
@@ -561,7 +509,14 @@
       </section>
 
 
-      <section
+      <section class="projects" id="projects">
+<div class="collection">
+<div class="section-title"><p>01 · SELECTED WORK</p><h2>Finance case studies</h2><span>Seven interactive models built with synthetic data. Change the assumptions, compare scenarios and export your analysis.</span></div>
+<div class="downloads"><a href="assets/Maaz_Finance_Mining_Project_Case_Studies.pdf?v=21">Case studies · PDF ↓</a><a href="assets/Maaz_Finance_Mining_Synthetic_Models.xlsx" download>Sample models · Excel ↓</a></div>
+${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
+<div><small>0${n+1} &nbsp; / &nbsp; ${c[0]}</small><h3>${c[1]}</h3><h4>${c[2]}</h4><p>${r.note}</p><a href="projects/${slugs[n]}/">Explore the model →</a></div>
+<div>${chart(n,r)}</div></article>`}).join('')}
+</div></section><section
         class="about"
         id="about"
       >
@@ -569,11 +524,11 @@
         <div class="section-title">
 
           <p>
-            01 � ABOUT
+            02 · ABOUT
           </p>
 
           <h2>
-            Budgeting and performance analysis built for better business decisions.
+            How I work with operations teams.
           </h2>
 
         </div>
@@ -626,7 +581,7 @@
         <div class="section-title centered">
 
           <p>
-            02 � PROFESSIONAL RECOMMENDATIONS
+            03 · PROFESSIONAL RECOMMENDATIONS
           </p>
 
           <h2>
@@ -695,145 +650,7 @@
 
 
 
-      <section
-        class="projects"
-        id="projects"
-      >
-
-        <div class="section-title centered">
-
-          <p>
-            03 � SELECTED PROJECTS
-          </p>
-
-          <h2>
-            Reporting and analysis built around business performance.
-          </h2>
-
-          <span>
-            Selected examples from business intelligence,
-            operations, mining, planning and workforce analytics.
-            Confidential data and employee information are excluded.
-          </span>
-
-        </div>
-
-
-        <div class="project-stack">
-
-          ${list(
-            p.projects,
-            project => `
-
-              <article class="case-study">
-
-                <div class="case-number">
-                  ${$(project.number)}
-                </div>
-
-                <div class="case-copy">
-
-                  <p class="case-label">
-                    ${$(project.category)}
-                  </p>
-
-                  <h3>
-                    ${$(project.title)}
-                  </h3>
-
-                  <p class="case-summary">
-                    ${$(project.summary)}
-                  </p>
-
-
-                  <div class="case-detail">
-
-                    <div>
-
-                      <b>
-                        Challenge
-                      </b>
-
-                      <p>
-                        ${$(project.challenge)}
-                      </p>
-
-                    </div>
-
-
-                    <div>
-
-                      <b>
-                        Solution
-                      </b>
-
-                      <p>
-                        ${$(project.solution)}
-                      </p>
-
-                    </div>
-
-                  </div>
-
-
-                  <ul>
-
-                    ${list(
-                      project.impact,
-                      x => `
-                        <li>
-                          ${check}
-                          ${$(x)}
-                        </li>
-                      `
-                    )}
-
-                  </ul>
-
-
-                  ${project.url ? `<p><a class="project-link" href="${$(project.url)}">Open interactive model</a></p>` : ""}
-
-                  <div class="tool-list">
-
-                    ${list(
-                      project.tools,
-                      x => `<span>${$(x)}</span>`
-                    )}
-
-                  </div>
-
-                </div>
-
-
-                <div class="visual-shell">
-
-                    ${project.url ? `
-                      <div class="project-visual" aria-label="${$(project.title)} project summary">
-                        <span>PROJECT ${$(project.number)}</span>
-                        <strong>${$(project.title)}</strong>
-                        <p>${$(project.impact[0])} / ${$(project.impact[1])}</p>
-                        <small>SYNTHETIC, INTERACTIVE DEMONSTRATION</small>
-                      </div>
-                    ` : project.image
-      ? `
-        <img
-          class="project-dashboard-image"
-          src="${$(project.image)}"
-          alt="${$(project.title)} dashboard preview"
-        >
-      `
-      : dashboard(project.visual)
-  }
-
-                </div>
-
-              </article>
-            `
-          )}
-
-        </div>
-
-      </section>
+      
 
 
       <section class="pipeline">
@@ -841,7 +658,7 @@
         <div class="section-title centered light">
 
           <p>
-            04 � WORKING METHOD
+            04 · WORKING METHOD
           </p>
 
           <h2>
@@ -936,7 +753,7 @@
         <div class="section-title">
 
           <p>
-            05 � CAPABILITIES
+            05 · CAPABILITIES
           </p>
 
           <h2>
@@ -1033,11 +850,11 @@
         <div class="section-title centered">
 
           <p>
-            06 � EXPERIENCE
+            06 · EXPERIENCE
           </p>
 
           <h2>
-            Experience across business analysis, reporting, operations and budgeting.
+            From project reporting to financial planning.
           </h2>
 
         </div>
@@ -1122,11 +939,11 @@
         <div>
 
           <p class="overline">
-            07 � CONTACT
+            07 · CONTACT
           </p>
 
           <h2>
-            Have a finance, budgeting or performance challenge where data needs to become clearer?
+            Let’s talk about your finance team.
           </h2>
 
           <p>
@@ -1193,7 +1010,7 @@
           <div>
 
             <span class="contact-icon">
-              ?
+              ◉
             </span>
 
             <span>
@@ -1235,7 +1052,7 @@
       </p>
 
       <span>
-        c 2026 ${$(p.name)}
+        © 2026 ${$(p.name)}
       </span>
 
     </footer>
