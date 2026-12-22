@@ -7,8 +7,8 @@ document.querySelector("main").innerHTML=`
 <div class="workspace"><aside><div class="labelrow"><h2>Assumptions</h2><button id="reset">Reset</button></div>
 <form id="inputs">${defs[n].map(([k,l,v])=>`<label>${l}${k==='approved'?'<select id="approved"><option value="0">Pending</option><option value="1">Approved</option></select>':`<input type="number" id="${k}" min="${k==='years'?2:['fx','days'].includes(k)?1:0}" max="${k==='years'?20:k==='days'?31:l.includes('%')?100:1e10}" step="${['years','days','missing','duplicates','rigs'].includes(k)?1:'any'}" value="${v}" required>`}</label>`).join('')}</form></aside>
 <section><div id="error" role="alert"></div><div id="output"></div>
-<article><h2>Method</h2><p>${c[4]}</p>${n===0?'<p>Depreciation spreads initial and sustaining capital over the mine life. Tax applies only to positive operating profit. The sustaining cost includes mining, processing, overhead, royalties and sustaining capital per recovered ounce. IRR is shown for conventional cash flows within the search range only.</p>':''}<h2>Management follow-up</h2><p>${c[5]}</p></article></section></div>
-<div class="end"><a href="../../#projects">← All case studies</a><a href="../${slugs[(n+1)%7]}/">Next · ${cases[(n+1)%7][1]} →</a></div>`;
+<article><h2>Method</h2><p>${c[4]}</p>${n===0?'<p>Net present value (NPV) measures value after deducting the initial investment. The internal rate of return (IRR) is the discount rate that brings NPV to zero. A troy ounce contains 31.1035 grams.</p><p>Depreciation spreads initial and sustaining capital over the mine life. Tax applies only to positive operating profit. The sustaining cost includes mining, processing, overhead, royalties and sustaining capital per recovered ounce. IRR is shown for conventional cash flows within the search range only.</p>':''}<h2>Management follow-up</h2><p>${c[5]}</p></article></section></div>
+<div class="end"><a href="../../assets/Maaz_Finance_Mining_Synthetic_Models.xlsx?v=23" download>Excel workbook ↓</a><a href="../../assets/Maaz_Finance_Mining_Project_Case_Studies.pdf?v=23#page=${n+1}">Worked example · PDF</a></div><div class="end"><a href="../../#projects">← All case studies</a><a href="../${slugs[(n+1)%7]}/">Next · ${cases[(n+1)%7][1]} →</a></div>`;
 const columns=['y','ore','waste','feed','ounces','revenue','mineCost','plantCost','royalty','ebitda','tax','flow','cumulative'],names=['Year','Ore Mt','Waste Mt','Feed Mt','Gold oz','Revenue','Mining','Plant','Royalty','EBITDA','Tax','FCF','Cumulative'];
 let csv=[];
 function run(){
@@ -20,7 +20,7 @@ function run(){
  const r=analyse(n,i);
  const annual=r.annual.map(x=>columns.map(k=>+x[k].toFixed(4)));
  q('output').innerHTML=`
- <div class="metrics">${r.rows.slice(0,4).map(([l,v,u])=>`<div>${l}<strong>${v}</strong><small>${u}</small></div>`).join('')}</div>
+ <div class="metrics">${r.rows.slice(0,4).map(([l,v,u])=>`<div class="${['Spending variance','Budget remaining','Margin impact','Project NPV','Release decision'].includes(l)?(v==='Hold'||(l==='Spending variance'?parseFloat(v)>0:parseFloat(v)<0)?'bad':v==='Ready'||parseFloat(v)!==0?'good':''):''}">${l}<strong>${v}</strong><small>${u}</small></div>`).join('')}</div>
  <div class="readout" aria-live="polite"><b>What the numbers mean</b><p>${r.note}</p></div>
  ${chart(n,r)}<article><h2>Supporting figures</h2><table>${r.rows.slice(4).map(([l,v,u])=>`<tr><th>${l}</th><td>${v} ${u}</td></tr>`).join('')}</table>
  ${n===6?'<p>Each pass represents one completed check. Hold means the check is incomplete or blocked.</p>':''}</article>
