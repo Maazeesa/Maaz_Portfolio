@@ -13,12 +13,12 @@ window.PORTFOLIO = {
   profileImage: "assets/mo-maaz-profile.jpg",
   cvFile: "assets/Mo-Maaz-CV.pdf",
 
-  headlineLine1: "Financial planning for",
-  headlineLine2: "mining operations.",
+  headlineLine1: "Understanding the business",
+  headlineLine2: "behind the numbers.",
 
-  introduction: "I’m Mo Maaz, a Financial Analyst based in Riyadh. I build drilling budgets, investigate cost variances and model how production decisions affect cash flow.",
+  introduction: "I’m Mo Maaz, a Financial Analyst in Riyadh. I work with finance and operations teams to build multi-year plans, test investment decisions and explain how changes in production affect costs and cash flow.",
 
-  availability: "Open to finance, FP&A and mining cost analysis roles",
+  availability: "Open to FP&A, commercial finance and business performance roles",
 
   stakeholders: [
     "CFO Office",
@@ -36,9 +36,9 @@ window.PORTFOLIO = {
   ],
 
   metrics: [
-    { value: "4+", label: "Years' experience" },
-    { value: "40+", label: "Sites covered" },
-    { value: "35+", label: "Rigs tracked" }
+    {value:"42 months", label:"Planning horizon"},
+    {value:"3", label:"Projects in the production plan"},
+    {value:"2", label:"Feasibility studies supported"}
   ],
 
   tools: [
@@ -51,16 +51,16 @@ window.PORTFOLIO = {
   ],
 
   about: [
-"I joined Saudi Gold Refinery in MIS and mine planning before moving into Finance. Working with site teams taught me to trace a cost variance back to an operating decision.",
-"For the 2027–2028 drilling spare parts budget, I linked planned metres and rig hours to component life. That lets the team update replacement requirements when the drilling schedule changes.",
-"I also support feasibility studies and prepare reports for finance and mining leadership. My reporting combines site submissions, Excel and Power BI to track production, costs and risks."
-],
+    "At Saudi Gold Refinery, I’ve worked across production planning, payroll and finance. That experience shapes how I approach a budget. I start with the work a team needs to deliver and the people, equipment and time it will take.",
+    "I helped develop a 42-month production plan covering three mining projects and contributed to two feasibility studies. I worked with technical and finance colleagues to test how changes in output, costs and gold prices affect expected cash flow and project value.",
+    "I also built tools for field teams to record daily activity. Linking those records to financial reports lets me investigate why costs changed and explain which assumptions management should revisit."
+  ],
 
   expertise: [
-    "Departmental budgeting & cost planning",
+    "Integrated budgeting and forecasting",
     "Business performance analysis",
     "Management reporting",
-    "Forecasting & scenario support",
+    "Investment and scenario analysis",
     "Business intelligence",
     "Reporting automation"
   ],
@@ -79,7 +79,7 @@ window.PORTFOLIO = {
   capabilities: [
     { name: "Financial Planning & Analysis", skills: "Budgeting, Forecasting, Variance Analysis, Financial Modeling" },
     { name: "Cost & Management Accounting", skills: "Cost Analysis, Unit Economics, Cost Control, Management Reporting" },
-    { name: "Mining & Operational Finance", skills: "Feasibility Support, Mine Planning, Production Drivers, Mining Economics" },
+    { name: "Operational Finance", skills: "Feasibility Support, Mine Planning, Production Drivers, Mining Economics" },
     { name: "Financial Performance", skills: "Scenario Analysis, NPV, IRR, Sensitivity Analysis" },
     { name: "Business Intelligence", skills: "Power BI, Advanced Excel, Power Query, DAX" },
     { name: "Reporting Automation", skills: "Power Automate, Microsoft Forms, Data Validation, Review Controls" }
@@ -99,12 +99,13 @@ window.PORTFOLIO = {
       dates: "SEP 2024 - PRESENT",
       company: "SAUDI GOLD REFINERY CO. · RIYADH",
       title: "Financial Analyst",
-      reporting: "Finance · Mining operations · FP&A",
+      reporting: "Financial planning · Operations · Business performance",
       points: [
-        "Built the 2027–2028 drilling spare parts and components budget using rig capacity, planned metres, operating hours and component life.",
-        "Review estimates for Mining, Exploration, Laboratory and Head Office budgets and analyse actual and committed costs against plan.",
-        "Maintain daily operational reporting across 40+ sites and 35+ rigs using Microsoft Forms, Power Automate, Excel and Power BI.",
-        "Support feasibility studies with production assumptions, cost and revenue inputs, sensitivity analysis and NPV and IRR modelling."
+        "Contribute to budgets across exploration, drilling, mining, processing and workforce planning. Translate production schedules into equipment, staffing and cost requirements.",
+        "Compare actual spending and committed costs with plan, separating changes in activity from changes in the cost of delivering each unit of work.",
+        "Supported multi-year production planning and two project feasibility studies, including cash flow modelling and sensitivity analysis for net present value and internal rate of return.",
+        "Built data collection and reporting workflows using Microsoft Forms, Power Automate, Excel and Power BI to connect site activity with management reporting.",
+        "Analysed payroll and headcount trends to help finance and HR assess workforce costs."
       ]
     },
 
@@ -157,7 +158,7 @@ window.PORTFOLIO = {
     }
   ],
 
-  contactText: "I'm interested in budgeting, business performance, financial analysis, management reporting and finance-related analytical opportunities."
+  contactText: "I’m based in Riyadh and open to FP&A, commercial finance and business performance roles across industries."
 };
 
 

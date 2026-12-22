@@ -333,7 +333,7 @@
 
 
   document.title =
-    `${p.name} | ${p.title}`;
+    `${p.name} | ${p.title} · FP&A and Business Performance`;
 
 
   document.getElementById("portfolio").innerHTML = `
@@ -431,7 +431,7 @@
 
           <p class="overline">
             ${$(p.name).toUpperCase()}
-            · PROFESSIONAL PORTFOLIO
+            · FP&amp;A AND BUSINESS PERFORMANCE
           </p>
 
           <div class="title-badge">
@@ -511,8 +511,8 @@
 
       <section class="projects" id="projects">
 <div class="collection">
-<div class="section-title"><p>01 · SELECTED WORK</p><h2>Finance case studies</h2><span>Seven interactive models built with synthetic data. Change the assumptions, compare scenarios and export your analysis.</span></div>
-<div class="downloads"><a href="assets/Maaz_Finance_Mining_Project_Case_Studies.pdf?v=21">Case studies · PDF ↓</a><a href="assets/Maaz_Finance_Mining_Synthetic_Models.xlsx" download>Sample models · Excel ↓</a></div>
+<div class="section-title"><p>01 · SELECTED WORK</p><h2>Seven business decisions through a finance lens</h2><span>These examples use fictional mining and workforce data. Change the assumptions to see how volume, cost and capacity affect a decision.</span></div>
+<div class="downloads"><a href="assets/Maaz_Finance_Mining_Project_Case_Studies.pdf?v=22">Case studies · PDF ↓</a><a href="assets/Maaz_Finance_Mining_Synthetic_Models.xlsx" download>Sample models · Excel ↓</a></div>
 ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
 <div><small>0${n+1} &nbsp; / &nbsp; ${c[0]}</small><h3>${c[1]}</h3><h4>${c[2]}</h4><p>${r.note}</p><a href="projects/${slugs[n]}/">Explore the model →</a></div>
 <div>${chart(n,r)}</div></article>`}).join('')}
@@ -528,7 +528,7 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
           </p>
 
           <h2>
-            How I work with operations teams.
+            How I build a financial plan
           </h2>
 
         </div>
@@ -585,12 +585,11 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
           </p>
 
           <h2>
-            Trusted by senior business, finance and operational leadership.
+            What colleagues say about my work
           </h2>
 
           <span>
-            Formal recommendations recognising analytical,
-            operational and decision-support contributions.
+            
           </span>
 
         </div>
@@ -662,7 +661,7 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
           </p>
 
           <h2>
-            From disconnected data to decision support.
+            How I investigate a cost overrun
           </h2>
 
         </div>
@@ -677,11 +676,11 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
             </span>
 
             <b>
-              Collect
+              Define the gap
             </b>
 
             <p>
-              Systems, Excel, forms and operational files
+              Compare actual output and spending with the plan.
             </p>
 
           </div>
@@ -696,11 +695,11 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
             </span>
 
             <b>
-              Transform
+              Trace the cause
             </b>
 
             <p>
-              Clean, validate, combine and model
+              Match shift logs and equipment hours to costs.
             </p>
 
           </div>
@@ -715,11 +714,11 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
             </span>
 
             <b>
-              Analyse
+              Test the options
             </b>
 
             <p>
-              KPIs, trends, exceptions and forecasts
+              Recalculate the budget for actual output and test alternatives.
             </p>
 
           </div>
@@ -734,11 +733,11 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
             </span>
 
             <b>
-              Deliver
+              Follow up
             </b>
 
             <p>
-              Dashboards, reports and automated actions
+              Explain the trade-offs and check the next month’s results.
             </p>
 
           </div>
@@ -757,7 +756,7 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
           </p>
 
           <h2>
-            Analytical capability supported by business and operational understanding.
+            Finance, operations and technology
           </h2>
 
         </div>
@@ -867,9 +866,7 @@ ${cases.map((c,n)=>{const r=analyse(n,base(n));return `<article class="study">
           </strong>
 
           <span>
-            Professional experience across mining analytics,
-            business reporting, data leadership,
-            operations and project reporting.
+            Experience across financial planning, operational analysis, workforce costs and reporting systems.
           </span>
 
         </div>
